@@ -525,7 +525,7 @@ window.studioContent = {
       "category": "screening",
       "type": "3D",
       "description": "A heartwarming story of Pip and a little mushroom who discover the beauty of friendship, different perspectives, and appreciating what we have. A story that reminds us that what feels like a problem to us might be someone else's dream.",
-      "link": "",
+      "link": "https://youtu.be/TZ7rXI6hyVs",
       "media": "work/short-films/Ai%203d%20short%20flim%20002.png"
     },
     {

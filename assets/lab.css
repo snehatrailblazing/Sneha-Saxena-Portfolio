@@ -1,0 +1,41 @@
+.pagehero{padding:30px 0 52px;background:radial-gradient(ellipse at 85% 34%,var(--accent),transparent 69%),#fffbf4}
+.pagegrid{grid-template-columns: .83fr 1.3fr;gap:4vw;margin-top:22px}
+.pagegrid h1{font-size:clamp(48px,5.4vw,88px);letter-spacing:-.055em;line-height:1.02;margin:18px 0}
+.pagegrid h3{font:700 clamp(25px,2.35vw,38px)/1.04 Hand,cursive;color:#855083;margin:10px 0}
+.pagegrid p{font-size:16px;line-height:1.65;color:#655870}
+.lab{overflow:hidden;border-radius:26px;background:#fffaf4;box-shadow:0 24px 52px -23px #55315366,0 3px 8px #41244d13;border:5px solid #fffaf4;animation:arrive .6s ease-out}
+@keyframes arrive{from{opacity:.2;transform:translateY(14px)}}
+#stage{aspect-ratio:1.5;position:relative;overflow:hidden;background:var(--accent);border-radius:21px;user-select:none;touch-action:pan-y;isolation:isolate}
+#stage>img,#stage>svg{width:100%;height:100%;position:absolute;inset:0;pointer-events:none}
+#stage:before{content:'✦   STUDIO DEMO';position:absolute;top:14px;left:14px;background:#271e3bc9;color:white;font:700 10px var(--sans);letter-spacing:1.6px;padding:7px 12px;border-radius:30px;z-index:2}
+#stage.drag{cursor:ew-resize}
+#stage .split{position:absolute;height:100%;width:2px;background:white;transform:translateX(-50%);box-shadow:0 0 5px #1d0f36}
+.split:after{content:'↔';padding:5px 10px;border-radius:100%;background:white;position:absolute;top:50%;transform:translate(-50%,-50%);font-size:18px}
+#deck,.caption{display:flex;align-items:center;gap:10px;padding:14px 16px 0}
+.caption{justify-content:space-between;padding:10px 17px 9px;color:#675972;font-size:13px}
+.lab button,.viewer button,.zoom{border:none;background:#ece5f3;padding:9px 15px;border-radius:30px;white-space:nowrap;font:bold 13px var(--sans)}
+.lab button:hover,.lab button.on,.viewer button:hover,.zoom:hover{background:#49345b;color:white}
+#expand{background:none;color:#604178;padding:5px}
+#expand:hover{text-decoration:underline}
+#deck input{flex:1;min-width:38px;width:0;accent-color:#844fa9;cursor:pointer}
+#deck output{font-variant-numeric:tabular-nums;font-weight:700;font-size:13px;min-width:48px;text-align:center}
+#projects,.process{padding:54px 0}
+.empty-gallery{padding:25px;background:color-mix(in srgb,var(--accent) 30%,white);border-style:solid}
+.empty-gallery p,.processcard p{margin:0;color:#675972}
+.projectmedia{position:relative}
+.zoom{position:absolute;bottom:12px;right:12px;background:#fffaf4ed;box-shadow:0 4px 12px #31263e40}
+.viewer{width:fit-content;max-width:96vw;padding:12px;background:#fffaf4;max-height:96dvh}
+.viewer::backdrop{background:#130e21e8}
+.viewer .lab{width:min(90vw,110dvh);box-shadow:none;border:none}
+.viewer>img{margin:auto;max-height:68dvh;object-fit:contain;border-radius:14px;cursor:zoom-in}
+.viewer>img.big{max-height:none;max-width:none;cursor:zoom-out}
+.viewer .bar{display:flex;align-items:center;gap:10px;margin:8px;position:sticky;left:0;top:0;background:#fffaf4;padding:5px;border-radius:20px;z-index:4}
+.viewer b{margin-right:auto}
+.viewer p{margin:8px;max-width:76ch}
+.processcard{cursor:pointer;transition:.25s;background:linear-gradient(115deg,#fffdf8,var(--accent))}
+.processcard:hover,.processcard:focus-visible{transform:translateY(-4px);box-shadow:0 8px 25px #60386217}
+.processcard b:after{content:'＋';float:right;font-size:22px}
+.processcard[aria-expanded=true] b:after{content:'−'}
+@media(max-width:960px){.pagegrid{grid-template-columns:1fr;gap:24px}.pagegrid p{max-width:680px}.pagegrid .actions{margin-top:15px}.lab{width:100%;max-width:740px;margin:auto}.pagehero{padding:16px 0 30px}.pagegrid h1{margin:9px 0}.pagegrid h3{margin:6px 0}.pagegrid p{margin:8px 0;font-size:14px}.pagegrid .btn{padding:10px 13px;font-size:12px}}
+@media(max-width:570px){#deck,.caption{gap:5px;padding:9px 6px 4px}.lab button,.viewer button{padding:8px 10px;font-size:11px}.caption,#deck output{font-size:11px}#stage:before{font-size:8px;top:8px;left:8px;padding:5px 8px}.pagegrid h1{font-size:42px}.lab{border-radius:20px}.pagegrid .actions{gap:6px}.viewer{padding:5px}}
+@media(prefers-reduced-motion:reduce){.lab{animation:none}}

@@ -8,3 +8,26 @@
 @media(max-width:1040px){.scenegrid{padding-left:5%;grid-template-columns:46fr 54fr}.navwrap{padding:13px 4%}.navwrap>.btn{display:none}.hello h1{font-size:7.4vw}.hello .btn{font-size:14px;padding:11px 16px}.brand{font-size:22px}}
 @media(max-width:760px){.scenegrid{display:flex;flex-direction:column;padding:35px 5% 78px}.hello{text-align:center}.hello h1{font-size:clamp(49px,12vw,74px);margin:10px 0 15px}.hello h1 br{display:none}.hello h1 em:before{content:' '}.hello h1 svg{width:25px;height:30px;margin-left:0}.hello p{font-size:15px;max-width:390px}.hello .actions{justify-content:center;gap:8px;margin-top:18px}.hello .btn{min-height:46px;font-size:13px;padding:10px 14px;gap:6px}.sign{font-size:21px}.model{width:min(100%,490px);margin-top:20px}.wave{height:42px}.turn{bottom:-30px}.work{padding-top:23px}.navlinks.open{z-index:15}.bar strong{font-size:15px}#quest{font-size:14px}.pagegrid{min-width:0}.pagegrid h1{font-size:clamp(40px,11vw,64px)}}
 @media(max-width:760px){.dust{opacity:.38}.hello h1{font-size:clamp(41px,10.7vw,74px)}.hello h1 svg{width:20px;margin-left:2px}.hello .actions{margin-top:12px}.scenegrid{padding-top:25px}.pagegrid>*{min-width:0}.pagegrid h1{overflow-wrap:anywhere}.model{margin-top:28px}}@media(prefers-reduced-motion:reduce){.float,.dust i,.hello,.reveal,.page-visual,.mini img{animation:none!important}}
+
+/* Portfolio project buttons */
+
+#gallery .project{display:flex;flex-direction:column;min-width:0}
+#gallery .projectmedia{flex:none}
+#gallery .projectcontent{display:flex;flex-direction:column;flex:1}
+#gallery .editline{margin-top:auto;padding-top:6px;flex-wrap:wrap;gap:10px}
+#gallery .projectcontent .editline > :is(a,button.viewProject){
+ display:inline-flex;align-items:center;justify-content:center;gap:12px;
+ min-height:44px;padding:10px 21px;box-sizing:border-box;
+ background:#40354f;color:#fffaf3;border:2px solid #30253e;border-radius:4px;
+ font:inherit;font-size:14px;font-weight:700;line-height:1.4;text-decoration:none;
+ cursor:pointer;box-shadow:0 4px 10px #40354f26;
+ transition:background .2s,transform .2s,box-shadow .2s;
+}
+#gallery .viewProject span{font-size:17px;line-height:1;transition:transform .2s}
+#gallery .projectcontent .editline > :is(a,button.viewProject):focus-visible{outline:3px solid #8552bf;outline-offset:3px}
+@media(hover:hover){
+ #gallery .projectcontent .editline > :is(a,button.viewProject):hover{background:#67458b;border-color:#67458b;transform:translateY(-2px);box-shadow:0 6px 14px #56347738}
+ #gallery .viewProject:hover span{transform:translate(2px,-2px)}
+}
+#gallery .projectcontent .editline > :is(a,button.viewProject):active{transform:translateY(1px)}
+@media(prefers-reduced-motion:reduce){#gallery .projectcontent .editline > :is(a,button.viewProject),#gallery .projectcontent .editline > :is(a,button.viewProject) span{transition:none;transform:none!important}}

@@ -1,0 +1,78 @@
+/* Christmas at Sneha Studios */
+:root{--ink:#153f36;--muted:#52615a;--ivory:#fffaf1;--line:#19443629;--berry:#a42034;--ever:#0d4036;--brass:#eebe67}
+body{background:var(--ivory);color:var(--ink)}
+header:has(.navwrap){background:#fffaf1fa;border-bottom:1px solid #d4af60}
+.brand svg path:first-child{fill:var(--ever)}.brand svg path:nth-child(2){fill:var(--berry)}
+.navlinks a:hover,.navlinks a.here,.sign,.hello em,.pagegrid h3,.work .eyebrow,.project .eyebrow,.journey .eyebrow,#tools .eyebrow,.label #use{color:var(--berry)}
+.hello h1 svg path{stroke:#c28a2e}
+.sky,.pagehero{position:relative;background:radial-gradient(ellipse at 19% 47%,#fffaf0 8%,transparent 58%),radial-gradient(ellipse at 82% 85%,#f5ddce,transparent 50%),linear-gradient(115deg,#f8edda,#bdd9cc 90%);isolation:isolate}
+.sky{padding-top:55px}.pagehero{padding-top:102px}
+.sky:before,.pagehero:before,.footer:before{content:"";display:block;position:absolute;top:0;left:0;right:0;height:121px;pointer-events:none;z-index:2;background:url(christmas-garland.webp) center top/660px auto repeat-x;filter:drop-shadow(0 5px 5px #253d311e)}
+.sky .dust i{color:#cb9034}.sky .dust i:nth-child(even){color:#fff}.wave path{fill:var(--ivory)}
+.hello p,.pagegrid p,.pagehero .crumb{color:#354f47}
+.scenegrid,.pagehero>.wrap{position:relative;z-index:1}
+.model img{filter:drop-shadow(0 24px 20px #17473b38)}
+.sky .turn,.pagehero .lab,.journey .print,.spec{border:1px solid #c39b5477;box-shadow:0 12px 35px #25443021}
+.pagehero .lab{border:5px solid #fffaf1}
+.turn button:hover,.bar button:hover,.pager button:hover,.filter:hover{background:#fae3d5}
+.btn:not(.light):not(.secondary),.filter.active,.lab button.on,.lab button:hover,.zoom:hover,.bookmarks button[aria-pressed=true],#ssApps button[aria-pressed=true]{background:var(--berry);color:white;border-color:var(--berry)}
+.hello .btn.secondary,.pagehero .btn.secondary{background:#fffaf1bb;color:var(--ever);border-color:var(--ever)}
+.btn:not(.light):hover,.filter.active:hover{background:var(--ever);border-color:var(--ever);color:white}
+.work{background:linear-gradient(var(--ivory),#f6e9d2,var(--ivory))}
+.workcard,.project{border-color:#b893513e;box-shadow:0 8px 20px #2449350c}
+.workcard .arrow,.workcard:hover .arrow{background:var(--ever);color:white}
+.workcard:hover .arrow{background:var(--berry)}
+.workcard .cardart,.projectmedia{background:linear-gradient(140deg,#e2efe4,#f8ebcf)}
+#gallery .projectcontent .editline > :is(a,button.viewProject){display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--berry);color:white;border:2px solid #851829;border-radius:4px;padding:9px 18px;min-height:44px;font:700 14px var(--sans);text-decoration:none}
+#gallery .projectcontent .editline > :is(a,button.viewProject):hover{background:var(--ever);border-color:var(--ever)}
+#gallery .editline{flex-wrap:wrap}
+.cinema,.footer{background:radial-gradient(ellipse at 78% 50%,#285447,transparent 62%),linear-gradient(110deg,#092f29,#0b3d34);color:#fff9e9}
+.cinema .eyebrow,.cinema .billing em,.cinema .billing h2 em,.cinema .reel-tabs button[aria-pressed=true]{color:#ffdb91}
+.cinema .billing p,.footer p,.footer small,.footer-bottom{color:#f8ecd6}
+#tools,.process{background:linear-gradient(120deg,#deeee2,#f4f4df)}
+.journey{background:radial-gradient(#ac733322 .85px,transparent 1px) 0 0/16px 16px,#f9eada}
+.processcard{background:linear-gradient(135deg,#fffcf6,#f7e9d1)}
+.footer{position:relative;padding-top:122px}.footer:before{background-position:left top}
+.footer a.light{color:var(--ever);background:#fff3d6}
+.footer .footer-bottom{align-items:center;flex-wrap:wrap}
+.footer button.holiday-switch,.footer button.holiday-switch:hover{color:#fffaf1;border:1px solid #f3cf86aa;border-radius:22px;padding:9px 16px;text-decoration:none;background:#ffffff0d}
+.footer button.holiday-switch:hover{background:#ffffff25}
+.frost-air{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.frost-air i{position:absolute;left:var(--x);top:-12px;width:var(--d);height:var(--d);border-radius:50%;background:white;box-shadow:0 0 5px #fff9;animation:studioSnow var(--t) linear var(--lag) infinite;opacity:.8}
+@keyframes studioSnow{0%{transform:translateX(-12px)}48%{transform:translateX(22px)}100%{top:103%;transform:translateX(-7px)}}
+body.winter-play{background:linear-gradient(#7099bd,#c2dfed 31%,#ffdfbe 56%,#f7ffff);color:var(--ever)}
+.winter-play .dark,.winter-play .logo{background:#8b1930;color:#fff9ec;border-color:#f0c888}
+.winter-play .panel,.winter-play dialog{color:#133f34;background:#fffaf0f2;border-color:#d4ab66}
+.winter-play .frost-air{position:fixed;z-index:1;opacity:.6}
+.winter-play :is(header,footer,.goal,#map,#readout,#toast,#action){z-index:2}
+@media(max-width:800px){
+ .sky:before,.pagehero:before,.footer:before{background-size:425px auto;height:78px}
+ .sky{padding-top:51px}.pagehero{padding-top:76px}.footer{padding-top:90px}
+}
+@media(prefers-reduced-motion:reduce){.frost-air{display:none}}
+.sky{background:radial-gradient(ellipse at 72% 55%,#467e81 0%,transparent 47%),radial-gradient(ellipse at 44% 104%,#79a3a2,transparent 48%),linear-gradient(130deg,#071e2c 3%,#0e3a45 64%,#0e3342);padding-top:70px}
+.sky:after{content:'';position:absolute;inset:auto 0 0;height:clamp(150px,17vw,340px);background:url(forest.webp) center bottom/100% 100% no-repeat;pointer-events:none}
+.sky .wave{display:none}
+.sky .hello,.sky .hello p{color:#fffbef}
+.sky .hello h1{text-shadow:0 4px 24px #0e1a242e}
+.sky .hello h1 em,.sky .sign{color:#ffda8f}
+.sky .hello h1 svg path{stroke:#ffbf67}
+.sky .hello .btn{background:#b41935;color:#fff;border:1px solid #fd9f87;box-shadow:0 6px 15px #260b1e29}
+.sky .hello .btn.secondary{background:#0c2e38c7;color:#fff9ee;border:1px solid #fff2d59e}
+.sky .hello .btn:hover{background:#fff2d6;color:#6c1627}
+.sky .model{isolation:isolate}
+.sky .model img{filter:drop-shadow(0 17px 17px #03192370);aspect-ratio:100/93;object-fit:contain;max-height:min(65vh,650px)}
+.sky .turn{background:#fffaf3;color:#113d35;box-shadow:0 7px 22px #091c294a}
+.sky .turn button{min-height:37px}
+.sky .scenegrid{padding-bottom:120px}
+.sky .model:before{content:"";position:absolute;z-index:-2;inset:0;background:radial-gradient(ellipse,#fdce7c66,transparent 68%);animation:noelLight 5s ease-in-out infinite alternate}
+.starRing{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.starRing i{position:absolute;font-style:normal;color:#ffe8b5;text-shadow:0 0 12px #ffb745;animation:noelLight 2.6s ease-in-out infinite alternate}
+@keyframes noelLight{from{opacity:.2}to{opacity:1}}
+.winterFlakes{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:5;contain:strict}
+.winterFlakes i{position:absolute;top:-18px;background:#fff;border-radius:50%;box-shadow:0 0 5px #e3f9ffb3;animation:flakeFall linear infinite}
+@keyframes flakeFall{0%{transform:translate3d(-18px,-20px,0)}24%{transform:translate3d(19px,25vh,0)}53%{transform:translate3d(-6px,54vh,0)}78%{transform:translate3d(26px,80vh,0)}100%{transform:translate3d(-9px,calc(100vh + 28px),0)}}
+.winter-play .winterFlakes{opacity:.72;z-index:1}
+body:has(dialog[open],.wide.reel-screen) .winterFlakes{visibility:hidden}
+@media(max-width:760px){.sky{padding-top:51px}.sky .scenegrid{padding-bottom:88px}.sky:after{background-size:auto 100%}.sky .model img{max-height:52vh}.winterFlakes i:nth-child(even){display:none}}
+@media(prefers-reduced-motion:reduce){.starRing i,.sky .model:before,.winterFlakes i{animation:none}.winterFlakes{display:none}}

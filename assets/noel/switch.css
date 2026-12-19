@@ -1,0 +1,14 @@
+.seasonPicker{display:flex;gap:3px;align-items:center;background:#fffaf2;border:1px solid #cdbcaa;padding:3px;border-radius:30px;flex-shrink:0;box-sizing:border-box;box-shadow:0 2px 7px #2b14250d}
+.seasonPicker button{border:none;border-radius:25px;padding:8px 12px;margin:0;font:700 13px/1.25 Round,'Trebuchet MS',sans-serif;background:transparent;box-shadow:none;color:#593d42;white-space:nowrap;cursor:pointer}
+.seasonPicker button:first-child:before{content:"❄";font-family:Georgia,serif;margin-right:5px}
+.seasonPicker button:hover{background:#f4e9df}
+.seasonPicker button[aria-pressed=true]{background:#473756;color:white}
+.seasonPicker button:first-child[aria-pressed=true]{background:#a51b34;color:white}
+.seasonPicker button:focus-visible{outline:3px solid #cd8525;outline-offset:2px}
+.seasonPicker.inVillage{position:fixed;top:132px;left:2.6%;z-index:6;pointer-events:auto}
+@media(max-width:1150px){header .navwrap{gap:10px;padding-inline:3%}header .navlinks{gap:14px;font-size:13px}header .navwrap>.btn{display:none}}
+@media(max-width:900px){header .navwrap{flex-wrap:wrap;gap:6px 12px;padding:9px 4%}header .navwrap .navlinks{order:5;width:100%;justify-content:center;gap:22px}header .navwrap .brand{font-size:21px}header .navwrap .brand svg{width:32px;height:34px}}
+@media(max-width:760px){header .navwrap .navlinks{top:100%;gap:15px}header .navwrap .menu{order:4;padding:6px 9px;font-size:13px}.seasonPicker button{font-size:12px;padding:7px 10px}.seasonPicker.inVillage{top:auto;bottom:92px;left:12px}}
+@media(max-width:520px){header .navwrap .seasonPicker{order:6;margin:0 auto;flex-basis:100%;justify-content:center;background:none;border:0;padding:0;box-shadow:none}header .navwrap .seasonPicker button{padding:7px 20px}header .navwrap .seasonPicker button[aria-pressed=false]{background:#efe9e1}header .navwrap{padding:6px 5% 8px;gap:4px}header .navwrap .brand{font-size:20px}html{scroll-padding-top:96px}}
+@media(max-width:1000px){.seasonPicker.inVillage{top:162px;left:12px;bottom:auto}}
+@media(max-height:510px){.seasonPicker.inVillage{top:107px;left:10px;transform:scale(.85);transform-origin:top left}}

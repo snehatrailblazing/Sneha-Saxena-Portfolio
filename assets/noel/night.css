@@ -1,4 +1,4 @@
-/* Christmas at Sneha Studios */
+/* Christmas at Sneha Saxena */
 :root{--ink:#153f36;--muted:#52615a;--ivory:#fffaf1;--line:#19443629;--berry:#a42034;--ever:#0d4036;--brass:#eebe67}
 body{background:var(--ivory);color:var(--ink)}
 header:has(.navwrap){background:#fffaf1fa;border-bottom:1px solid #d4af60}
@@ -69,10 +69,33 @@ body.winter-play{background:linear-gradient(#7099bd,#c2dfed 31%,#ffdfbe 56%,#f7f
 .starRing{position:absolute;inset:0;z-index:-1;pointer-events:none}
 .starRing i{position:absolute;font-style:normal;color:#ffe8b5;text-shadow:0 0 12px #ffb745;animation:noelLight 2.6s ease-in-out infinite alternate}
 @keyframes noelLight{from{opacity:.2}to{opacity:1}}
-.winterFlakes{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:5;contain:strict}
-.winterFlakes i{position:absolute;top:-18px;background:#fff;border-radius:50%;box-shadow:0 0 5px #e3f9ffb3;animation:flakeFall linear infinite}
+.winterFlakes{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:9;contain:strict}
+.winterFlakes i{position:absolute;top:-18px;background:#fff;border-radius:50%;box-shadow:0 0 5px #e3f9ffb3;animation:flakeFall linear infinite;animation-name:flakeFall!important;animation-iteration-count:infinite!important;animation-timing-function:linear!important}
 @keyframes flakeFall{0%{transform:translate3d(-18px,-20px,0)}24%{transform:translate3d(19px,25vh,0)}53%{transform:translate3d(-6px,54vh,0)}78%{transform:translate3d(26px,80vh,0)}100%{transform:translate3d(-9px,calc(100vh + 28px),0)}}
-.winter-play .winterFlakes{opacity:.72;z-index:1}
+.winter-play .winterFlakes{opacity:.83;z-index:3}
 body:has(dialog[open],.wide.reel-screen) .winterFlakes{visibility:hidden}
 @media(max-width:760px){.sky{padding-top:51px}.sky .scenegrid{padding-bottom:88px}.sky:after{background-size:auto 100%}.sky .model img{max-height:52vh}.winterFlakes i:nth-child(even){display:none}}
-@media(prefers-reduced-motion:reduce){.starRing i,.sky .model:before,.winterFlakes i{animation:none}.winterFlakes{display:none}}
+@media(prefers-reduced-motion:reduce){.starRing i,.sky .model:before{animation:none}}
+
+/* Midnight colour scheme across all breakpoints */
+.sneha-xmas body:not(.winter-play){background:#081f2a;color:#fff8e6}
+.sneha-xmas .sky,.sneha-xmas .pagehero{background:radial-gradient(ellipse at 74% 53%,#285760,transparent 53%),linear-gradient(120deg,#061925,#0d3541 80%,#092933)}
+.sneha-xmas header:has(.navwrap),.sneha-xmas header .navlinks{color:#fff8e9;background:#081f2a}
+.sneha-xmas .brand svg path:first-child{fill:#ffda8f}
+.sneha-xmas .brand svg path:nth-child(2){fill:#fc7868}
+.sneha-xmas .navlinks a:is(.here,:hover),.sneha-xmas .pagegrid h3,.sneha-xmas .pagehero .eyebrow,.sneha-xmas .process h3,.sneha-xmas .work .eyebrow,.sneha-xmas .journey .eyebrow,.sneha-xmas .nextlink .eyebrow,.sneha-xmas #tools>.wrap>.eyebrow,.sneha-xmas .galleryhead .eyebrow{color:#ffda8f}
+.sneha-xmas .pagehero .crumb,.sneha-xmas .pagegrid>div:first-child>p,.sneha-xmas .work .sectionhead p,.sneha-xmas .processcard p,.sneha-xmas .journey p{color:#d4e8e7}
+.sneha-xmas .work,.sneha-xmas #projects{background:linear-gradient(#0b3340,#081f2a)}
+.sneha-xmas #tools,.sneha-xmas .process{background:linear-gradient(145deg,#0c3036,#12443f)}
+.sneha-xmas .journey{background:radial-gradient(#ffffff18 1px,transparent 1px) 0 0/19px 19px,#0a2731}
+.sneha-xmas .processcard{background:#11373e;border-color:#cba86766}
+.sneha-xmas .filter,.sneha-xmas .menu{border-color:#fff3}
+.sneha-xmas .filter:hover:not(.active){color:#153f36}
+.sneha-xmas :is(.project,.workcard,.spec,.lab,.bookmarks button:not([aria-pressed=true]),.strip,.toolchips span,.pager,.print,.demo-box){color:#153f36}
+.sneha-xmas #ssApps button:not([aria-pressed=true]),.sneha-xmas .bookmarks button:not([aria-pressed=true]){background:#fff9ef;color:#153f36}
+.sneha-xmas #ssApps button[aria-pressed=true]{background:#a42034;color:white}
+.sneha-xmas .winterFlakes i{box-shadow:0 0 5px #b7edf099,0 1px 2px #14334452}
+.sneha-xmas .winterFlakes[data-falling=false] i{animation-play-state:paused!important}
+@media(prefers-reduced-motion:reduce){
+ html.sneha-xmas .winterFlakes i{animation-duration:var(--travel)!important;animation-delay:var(--phase)!important}
+}

@@ -12,3 +12,8 @@
 @media(max-width:520px){header .navwrap .seasonPicker{order:6;margin:0 auto;flex-basis:100%;justify-content:center;background:none;border:0;padding:0;box-shadow:none}header .navwrap .seasonPicker button{padding:7px 20px}header .navwrap .seasonPicker button[aria-pressed=false]{background:#efe9e1}header .navwrap{padding:6px 5% 8px;gap:4px}header .navwrap .brand{font-size:20px}html{scroll-padding-top:96px}}
 @media(max-width:1000px){.seasonPicker.inVillage{top:162px;left:12px;bottom:auto}}
 @media(max-height:510px){.seasonPicker.inVillage{top:107px;left:10px;transform:scale(.85);transform-origin:top left}}
+.seasonPicker button.snowControl[aria-pressed]{color:#103f44;background:#dbf1f4;font-size:12px;padding-inline:9px}
+.seasonPicker button.snowControl:hover{background:#bfe1e6}
+@media(max-width:1290px){header .navwrap:has(.snowControl)>.btn{display:none}}
+@media(max-width:1030px){header .navwrap:has(.snowControl){flex-wrap:wrap;gap:6px 10px}header .navwrap:has(.snowControl) .navlinks{order:5;width:100%;justify-content:center}}
+@media(max-width:610px){header .navwrap .seasonPicker:has(.snowControl){order:6;margin:auto;flex-basis:100%;justify-content:center;background:none;border:0;padding:0;box-shadow:none}header .navwrap .seasonPicker:has(.snowControl) button{padding:7px 10px}header .navwrap .seasonPicker:has(.snowControl) button[aria-pressed=false]{background:#efe9e1}html.sneha-xmas{scroll-padding-top:110px}}

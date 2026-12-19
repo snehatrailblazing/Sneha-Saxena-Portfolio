@@ -1,10 +1,15 @@
 ;(()=>{
 const game=!!document.querySelector('#world'),root=document.documentElement;
+if(game){
+ const logo=document.querySelector('header .logo');
+ if(logo)logo.textContent='← Sneha Saxena';
+ document.title='Starlight Village · Sneha Saxena';
+}
 let christmas=true;
 try {christmas=localStorage.getItem('sneha-noel-v2')!=='classic'}catch{}
 const override=new URL(location.href).searchParams.get('season');
 if(override)christmas=override==='christmas';
-const link=document.createElement('link');link.rel='stylesheet';link.href='assets/noel/switch.css';document.head.append(link);
+const link=document.createElement('link');link.rel='stylesheet';link.href='assets/noel/switch.css?v=dec19b';document.head.append(link);
 const control=document.createElement('div');control.className='seasonPicker';control.setAttribute('role','group');control.setAttribute('aria-label','Website theme');
 for(const [id,title] of [['christmas','Christmas'],['classic','Default']]){
  const b=document.createElement('button');b.type='button';b.textContent=title;
@@ -23,7 +28,7 @@ if(nav)nav.insertBefore(control,nav.querySelector(':scope > .btn'));
 else if(game){control.classList.add('inVillage');document.body.append(control)}
 if(!christmas)return;
 root.classList.add('sneha-xmas');
-const style=document.createElement('link');style.rel='stylesheet';style.href='assets/noel/night.css';document.head.append(style);
+const style=document.createElement('link');style.rel='stylesheet';style.href='assets/noel/night.css?v=dec19b';document.head.append(style);
 if(game)document.body.classList.add('winter-play');
 const room=document.querySelector('#room');
 if(room){
@@ -40,12 +45,31 @@ if(room){
  model.append(stars);
 }
 const reduced=matchMedia('(prefers-reduced-motion: reduce)');
-if(reduced.matches)return;
 const layer=document.createElement('div');layer.className='winterFlakes';layer.setAttribute('aria-hidden','true');
-for(let i=0;i<(game?40:84);i++){
- const flake=document.createElement('i'),scale=i%9===0?7:i%3===0?4:2;
- flake.style.cssText='left:'+(i*61.803%100)+'%;width:'+scale+'px;height:'+scale+'px;animation-duration:'+(22-scale*1.6+i%6)+'s;animation-delay:-'+(i*7.217%25)+'s;opacity:'+(scale===7?.58:.84);
- layer.append(flake)
+const snow=document.createElement('button');snow.type='button';snow.className='snowControl';
+control.append(snow);
+let running=!reduced.matches;
+try{
+ const saved=localStorage.getItem('sneha-snow-motion');
+ if(saved==='on'||saved==='off')running=saved==='on'
+}catch{}
+function applySnow(){
+ layer.setAttribute('data-falling',String(running));
+ snow.setAttribute('aria-pressed',String(running));
+ snow.setAttribute('aria-label','Animated snowfall');
+ snow.textContent=running?'Snow Ⅱ':'Snow ▶';
+ snow.title=running?'Pause snowfall':'Start snowfall';
+}
+snow.onclick=()=>{
+ running=!running;applySnow();
+ try{localStorage.setItem('sneha-snow-motion',running?'on':'off')}catch{}
+};
+applySnow();
+for(let i=0;i<(game?86:170);i++){
+ const f=document.createElement('i'),size=[3,5,3,4,7,3,4,3,5,2,4][i%11];
+ const duration=21-size*1.45+i%5;
+ f.style.cssText='left:'+(i*61.803%100)+'%;width:'+size+'px;height:'+size+'px;--travel:'+duration+'s;animation-duration:var(--travel);animation-delay:var(--phase);--phase:-'+((i*.414213+.16)%1*duration)+'s;opacity:'+(size>5?.62:.82);
+ layer.append(f)
 }
 document.body.append(layer);
 })();
